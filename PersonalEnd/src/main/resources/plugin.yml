@@ -1,0 +1,6 @@
+name: PersonalEnd
+version: 1.0.0
+main: com.burrilandia.personalend.PersonalEndPlugin
+api-version: '26.3'
+description: Crea un End independiente y persistente para cada jugador.
+author: BurrilandiaSMP
